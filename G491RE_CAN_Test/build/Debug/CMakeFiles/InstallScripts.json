@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Code/TM/SDL_PDB_Fall_2026/G491RE_CAN_Test/build/Debug/cmake_install.cmake",
+		"C:/Code/TM/SDL_PDB_Fall_2026/G491RE_CAN_Test/build/Debug/cmake/stm32cubemx/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

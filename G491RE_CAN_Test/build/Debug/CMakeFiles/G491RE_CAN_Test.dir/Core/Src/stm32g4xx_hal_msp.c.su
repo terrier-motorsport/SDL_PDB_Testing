@@ -1,0 +1,3 @@
+C:/Code/TM/SDL_PDB_Fall_2026/G491RE_CAN_Test/Core/Src/stm32g4xx_hal_msp.c:62:6:HAL_MspInit	16	static
+C:/Code/TM/SDL_PDB_Fall_2026/G491RE_CAN_Test/Core/Src/stm32g4xx_hal_msp.c:89:6:HAL_FDCAN_MspInit	128	static
+C:/Code/TM/SDL_PDB_Fall_2026/G491RE_CAN_Test/Core/Src/stm32g4xx_hal_msp.c:137:6:HAL_FDCAN_MspDeInit	16	static

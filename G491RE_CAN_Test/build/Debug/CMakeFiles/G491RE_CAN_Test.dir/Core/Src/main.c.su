@@ -1,0 +1,5 @@
+C:/Code/TM/SDL_PDB_Fall_2026/G491RE_CAN_Test/Core/Src/main.c:69:5:main	8	static
+C:/Code/TM/SDL_PDB_Fall_2026/G491RE_CAN_Test/Core/Src/main.c:134:6:SystemClock_Config	88	static
+C:/Code/TM/SDL_PDB_Fall_2026/G491RE_CAN_Test/Core/Src/main.c:181:13:MX_FDCAN1_Init	8	static
+C:/Code/TM/SDL_PDB_Fall_2026/G491RE_CAN_Test/Core/Src/main.c:224:13:MX_GPIO_Init	24	static
+C:/Code/TM/SDL_PDB_Fall_2026/G491RE_CAN_Test/Core/Src/main.c:249:6:Error_Handler	4	static,ignoring_inline_asm

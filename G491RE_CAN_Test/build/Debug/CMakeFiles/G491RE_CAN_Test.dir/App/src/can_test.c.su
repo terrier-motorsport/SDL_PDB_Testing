@@ -1,0 +1,12 @@
+C:/Code/TM/SDL_PDB_Fall_2026/G491RE_CAN_Test/App/src/can_test.c:48:13:say	176	static
+C:/Code/TM/SDL_PDB_Fall_2026/G491RE_CAN_Test/App/src/can_test.c:60:12:getkey	16	static
+C:/Code/TM/SDL_PDB_Fall_2026/G491RE_CAN_Test/App/src/can_test.c:68:13:stamp	16	static
+C:/Code/TM/SDL_PDB_Fall_2026/G491RE_CAN_Test/App/src/can_test.c:76:17:psr_read	16	static
+C:/Code/TM/SDL_PDB_Fall_2026/G491RE_CAN_Test/App/src/can_test.c:84:13:can_start	112	static
+C:/Code/TM/SDL_PDB_Fall_2026/G491RE_CAN_Test/App/src/can_test.c:130:12:can_send	56	static
+C:/Code/TM/SDL_PDB_Fall_2026/G491RE_CAN_Test/App/src/can_test.c:150:13:send_and_print	72	static
+C:/Code/TM/SDL_PDB_Fall_2026/G491RE_CAN_Test/App/src/can_test.c:166:13:can_recv	128	static
+C:/Code/TM/SDL_PDB_Fall_2026/G491RE_CAN_Test/App/src/can_test.c:182:13:status	48	static
+C:/Code/TM/SDL_PDB_Fall_2026/G491RE_CAN_Test/App/src/can_test.c:199:13:help	8	static
+C:/Code/TM/SDL_PDB_Fall_2026/G491RE_CAN_Test/App/src/can_test.c:207:6:can_test_init	8	static
+C:/Code/TM/SDL_PDB_Fall_2026/G491RE_CAN_Test/App/src/can_test.c:219:6:can_test_loop	120	static

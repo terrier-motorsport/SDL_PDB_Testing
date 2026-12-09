@@ -1,0 +1,9 @@
+C:/Code/TM/SDL_PDB_Fall_2026/G491RE_CAN_Test/App/src/hwt_can.c:10:12:hexval	16	static
+C:/Code/TM/SDL_PDB_Fall_2026/G491RE_CAN_Test/App/src/hwt_can.c:18:5:hwt_can_parse	64	static
+C:/Code/TM/SDL_PDB_Fall_2026/G491RE_CAN_Test/App/src/hwt_can.c:56:13:hwt_can_parse_error	16	static
+C:/Code/TM/SDL_PDB_Fall_2026/G491RE_CAN_Test/App/src/hwt_can.c:68:5:hwt_can_fmt	48	static
+C:/Code/TM/SDL_PDB_Fall_2026/G491RE_CAN_Test/App/src/hwt_can.c:82:6:hwt_can_equal	16	static
+C:/Code/TM/SDL_PDB_Fall_2026/G491RE_CAN_Test/App/src/hwt_can.c:88:6:hwt_can_timing	56	static
+C:/Code/TM/SDL_PDB_Fall_2026/G491RE_CAN_Test/App/src/hwt_can.c:118:10:hwt_can_bitrate	24	static
+C:/Code/TM/SDL_PDB_Fall_2026/G491RE_CAN_Test/App/src/hwt_can.c:125:10:hwt_can_sample_permille	24	static
+C:/Code/TM/SDL_PDB_Fall_2026/G491RE_CAN_Test/App/src/hwt_can.c:131:13:hwt_can_lec_name	16	static
