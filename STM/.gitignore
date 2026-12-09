@@ -1,0 +1,22 @@
+# Build output (CMake presets and host unit tests)
+build/
+build-test/
+out/
+*.elf
+*.hex
+*.bin
+*.map
+*.su
+*.cyclo
+
+# STM32CubeIDE / editor files
+Debug/
+Release/
+.settings/
+.vscode/
+*.launch
+.idea/
+
+# OS junk
+Thumbs.db
+.DS_Store
